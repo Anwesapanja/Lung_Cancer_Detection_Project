@@ -7,6 +7,7 @@ NON-SMALL CELL LUNG CANCER
 *Large cell carcinoma
 *Squamous cell carcinoma
 *Normal
+*Hello
 
 Here, the Resnet 50 model is more precise.
 
